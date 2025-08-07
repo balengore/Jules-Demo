@@ -1,0 +1,45 @@
+body {
+    font-family: sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#app {
+    display: flex;
+    width: 80%;
+    margin-top: 20px;
+}
+
+#city-list {
+    width: 20%;
+    border-right: 1px solid #ccc;
+    padding-right: 20px;
+}
+
+#activity-list {
+    width: 40%;
+    padding: 0 20px;
+}
+
+#map-container {
+    width: 40%;
+}
+
+#map {
+    height: 400px;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+li {
+    cursor: pointer;
+    padding: 5px 0;
+}
+
+li:hover {
+    background-color: #f0f0f0;
+}
